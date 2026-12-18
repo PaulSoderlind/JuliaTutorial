@@ -24,14 +24,13 @@ This repository contains my Julia tutorials (aimed at students in finance and ec
 
 5. The plots are in png format. If you want sharper plots, change `default(fmt = :png)` to `default(fmt = :svg)` in one of the top cells.
 
-6. The current version is tested on Julia 1.12.
+6. The current version is tested on Julia 1.12 and 1.13.
 
 
 # Material for My Julia Course at UNISG (aimed at finance/econometrics students)
 
 ## Problem Sets 
-- Problem set 1-5 (see above in the list of files)
-- ...the rest (coming later)
+- Problem set (see above in the list of files)
 
 
 ## Walk-Throughs (Videos) of Some Notebooks
@@ -42,7 +41,7 @@ This repository contains my Julia tutorials (aimed at students in finance and ec
 [Basics](https://drive.google.com/file/d/1Ke9MEYJTQAmLgMVV_lk0fSgPZ6XIA--3/view?usp=sharing)
 
 2. [Functions](https://drive.google.com/file/d/1Ynx1kpwJaqcc6BohDtHIq9FP8GEeke5S/view?usp=sharing) and
-[Finding roots](https://drive.google.com/file/d/1H4RQEBTDw8FFzrksnuDm-ESLK9dlOyVU/view?usp=sharing)
+[Finding roots](https://drive.google.com/file/d/1H4RQEBTDw8FFzrksnuDm-ESLK9dlOyVU/view?usp=sharing) (slightly older)
 
 3. [Load and save data](https://drive.google.com/file/d/1NMj-xnv-40wPCym7Dh4Karw2FSDb0xTi/view?usp=sharing),
 [Plots](https://drive.google.com/file/d/17zIa5J7coV5ZcM3QaRqfMDGr0WCQGb2g/view?usp=sharing), and
